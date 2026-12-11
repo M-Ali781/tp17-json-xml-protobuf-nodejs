@@ -1,0 +1,99 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "Ali",
+      "salary": 9000
+    },
+    {
+      "id": 2,
+      "name": "Kamal",
+      "salary": 22000
+    },
+    {
+      "id": 3,
+      "name": "Amal",
+      "salary": 23000
+    }
+  ],
+  "sizesBytes": {
+    "JSON": 127,
+    "XML": 224,
+    "Protobuf": 41
+  },
+  "timings": {
+    "iterations": 10000,
+    "unit": "ms/op (moyenne)",
+    "JSON": {
+      "encode": 0.00050171,
+      "decode": 0.00124442
+    },
+    "XML": {
+      "encode": 0.04197932,
+      "decode": 0.06736088
+    },
+    "Protobuf": {
+      "encode": 0.0027605,
+      "decode": 0.00159651
+    }
+  },
+  "decoded": {
+    "JSON": {
+      "employee": [
+        {
+          "id": 1,
+          "name": "Ali",
+          "salary": 9000
+        },
+        {
+          "id": 2,
+          "name": "Kamal",
+          "salary": 22000
+        },
+        {
+          "id": 3,
+          "name": "Amal",
+          "salary": 23000
+        }
+      ]
+    },
+    "XML": {
+      "employee": [
+        {
+          "id": 1,
+          "name": "Ali",
+          "salary": 9000
+        },
+        {
+          "id": 2,
+          "name": "Kamal",
+          "salary": 22000
+        },
+        {
+          "id": 3,
+          "name": "Amal",
+          "salary": 23000
+        }
+      ]
+    },
+    "Protobuf": {
+      "employee": [
+        {
+          "id": 1,
+          "name": "Ali",
+          "salary": 9000
+        },
+        {
+          "id": 2,
+          "name": "Kamal",
+          "salary": 22000
+        },
+        {
+          "id": 3,
+          "name": "Amal",
+          "salary": 23000
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "tp17-json-xml-protobuf-nodejs",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Comparaison de la sérialisation JSON, XML et Protocol Buffers avec Node.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "protobufjs": "^7.5.4",
+    "xml-js": "^1.6.11"
+  }
+}
